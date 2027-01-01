@@ -1,6 +1,10 @@
 {
 	"repository": {},
 	"license": "MIT",
+	"overrides": {
+		"css-select": "7.0.0",
+		"css-what": "8.1.0"
+	},
 	"scripts": {
 		"deploy": "webpack --mode production",
 		"watch": "webpack --mode development --watch"
